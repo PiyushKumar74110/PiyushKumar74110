@@ -40,15 +40,6 @@ me.say_hi()
   <img width="95%" src="https://github-activity-graph.vercel.app/graph?username=PiyushKumar74110&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PiyushKumar74110/PiyushKumar74110/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PiyushKumar74110/PiyushKumar74110/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/PiyushKumar74110/PiyushKumar74110/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
 
 ## 🤝 Connect With Me
 
